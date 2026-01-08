@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <div class="container">
+        <button class="button">
+            <i class="fas fa-arrow-left"></i>
+            Voltar</button>
+        <h1 class="title">Compras da Semana</h1>
+
+        <form class="list">
+            <input class="input-field" type="text" id="itemAdd" placeholder="Adicione um novo item">
+            <button class="add-item" type="submit"> <p class="title-add">Adicionar item</p></button>
+        </form>
+
+        <ul class="items-list">
+            <li class="item"><input type="checkbox"> <p class="title-added">Pão de Forma </p><i id="trash" class="fas fa-trash delete-icon"></i></li>
+            <li class="item"><input type="checkbox"> <p class="title-added">Café Preto </p><i id="trash" class="fas fa-trash delete-icon"></i></li>
+            <li class="item"><input type="checkbox"> <p class="title-added">Suco de Laranja </p><i id="trash" class="fas fa-trash delete-icon"></i></li>
+        </ul>
+
+        <div class="alert" id="alert">
+            <p class="alert-message" id="alert-message"> O item foi Removido da Lista! </p>
+            <i class="fas fa-times close-alert"></i>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
